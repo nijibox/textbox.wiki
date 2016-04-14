@@ -1,0 +1,1 @@
+.env に `GA_TRACKING_ID` を設定することで、scriptタグが自動で挿入されます
